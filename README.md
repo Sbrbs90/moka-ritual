@@ -1,6 +1,6 @@
 # Moka: a tiny ritual
 
-A small interactive object for the quiet moment by the stove, while the moka pot is on. Made for the *Tiny Rituals* brief (EDT26, Interaction Design, Malmö University).
+An Arduino prototype that recreates the ritual of making coffee with a moka pot: you put it on the stove, you wait, and you know when the coffee is ready. Made for the Tiny Rituals brief (EDT26, Interaction Design, Malmö University).
 
 Press the button when you light the fire. The ring of light fills one LED at a time, flickering like a flame, in silence. When the coffee is ready the object starts to bubble and the ring turns from orange to deep red, calling you back until you press the button again to turn off the fire.
 
